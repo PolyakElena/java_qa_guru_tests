@@ -29,7 +29,8 @@ public class TestBase {
     static void setupEnv() {
 //        Configuration.browser = "chrome";
         Configuration.browser = System.getProperty("browser");
-        Configuration.browserSize = "1920x1080";
+//        Configuration.browserSize = "1920x1080";
+        Configuration.browserSize = System.getProperty("browserSize");
         Configuration.browserVersion = System.getProperty("browserVersion");
 //        Configuration.baseUrl = "https://demoqa.com";
         Configuration.baseUrl = System.getProperty("baseURL");
