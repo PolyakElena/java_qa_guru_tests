@@ -9,7 +9,6 @@ import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.BeforeEach;
 import org.openqa.selenium.chrome.ChromeOptions;
 import pages.RegistrationPage;
-import pages.TextBoxPage;
 
 import java.util.Map;
 
@@ -17,7 +16,6 @@ import static com.codeborne.selenide.Selenide.closeWebDriver;
 
 public class TestBase {
     RegistrationPage registrationPage = new RegistrationPage();
-    TextBoxPage textBoxPage = new TextBoxPage();
 
     @BeforeEach
     void addListener() {
@@ -27,15 +25,10 @@ public class TestBase {
 
     @BeforeAll
     static void setupEnv() {
-//        Configuration.browser = "chrome";
         Configuration.browser = System.getProperty("browser");
-//        Configuration.browserSize = "1920x1080";
         Configuration.browserSize = System.getProperty("browserSize");
         Configuration.browserVersion = System.getProperty("browserVersion");
-//        Configuration.baseUrl = "https://demoqa.com";
         Configuration.baseUrl = System.getProperty("baseURL");
-//        Configuration.timeout = 10000; // default 4000
-//        Configuration.remote = "https://user1:1234@selenoid.qa.guru/wd/hub";
         Configuration.remote = System.getProperty("remoteURL");
         Configuration.headless = Boolean.parseBoolean(System.getProperty("headless"));
 

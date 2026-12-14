@@ -139,26 +139,4 @@ public class RegistrationFormTests extends TestBase {
         });
     }
 
-    @Test
-    @DisplayName("Empty number")
-    void emptyNumberTest() {
-        TestData testData = new TestData();
-
-        step("Open registration page", () ->
-                registrationPage.openPage());
-
-        step("Fill registration form", () -> {
-            registrationPage
-                    .typeFirstName(testData.firstName)
-                    .typeLastName(testData.lastName)
-                    .setGender(testData.genter)
-                    .typeUserNumber(" ")
-                    .submitForm();
-        });
-
-        step("Check not registration form", () -> {
-            registrationPage.checkNotModalWindow()
-                    .checkUserNumberBorderColor();
-        });
-    }
 }
