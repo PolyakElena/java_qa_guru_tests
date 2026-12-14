@@ -27,3 +27,44 @@
 - Проверка валидации поля Email
 - Проверка валидации поля Номер телефона
 
+## 🏗 Сборка в Jenkins 
+
+Параметризованная сборка [Jenkins] (https://jenkins.qa.guru/view/java_students/job/44_Elena_P_ui_test_demo_qa/)
+
+![Сборка в Jenkins](images/screen/jenkins_build.png)
+
+### Параметры сборки в Jenkins:
+
+- _browser (браузер, по умолчанию chrome)_
+- _browserVersion (версия браузера, по умолчанию 160.0)_
+- _browserSize (размер окна браузера, по умолчанию 1920x1080)_
+- _headless (без открытия браузера, по умолчанию false)_
+- _baseUrl (адрес тестируемого веб-сайта, по умолчанию https://demoqa.com)_
+- _remote (хост удалённого сервера Selenoid, например selenoid.qa.guru)_
+
+
+## ▶️ Команда для запуска из терминала
+
+Удаленный запуск с использованием Jenkins+Selinoid(требуется логин и пароль):
+```bash  
+gradle clean test -Denv=remote
+```
+
+
+## 📈 Интеграция с Allure Report
+
+### *Основная страница отчёта*
+
+<p align="center">  
+<img title="Allure Overview Dashboard" src="images/screen/allure-jenkins.png" width="850">  
+</p>  
+
+### *Тест-кейсы*
+
+<p align="center">  
+<img title="Allure Tests" src="images/screen/allure-test.png" width="850">  
+</p>
+
+
+## 📊 Интеграция с Allure TestOps
+
