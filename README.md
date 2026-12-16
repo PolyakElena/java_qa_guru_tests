@@ -68,3 +68,23 @@ gradle clean test -Denv=remote
 
 ## 📊 Интеграция с Allure TestOps
 
+
+### Allure TestOps Dashboard
+
+<p align="center">  
+<img title="Allure TestOps Dashboard" src="images/screen/TestOps Dashboard.png" width="850">  
+</p>  
+
+### Авто и Ручные тест-кейсы
+
+<p align="center">  
+<img title="Allure Tests" src="images/screen/Allure Tests.png" width="850">
+
+</p>
+
+## 🎫 Интеграция с Jira
+
+<p align="center">  
+  <img title="Jira — задача по созданию тестов" src="images/screen/jira.png" width="850">
+
+</p>
