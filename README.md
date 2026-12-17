@@ -88,3 +88,21 @@ gradle clean test -Denv=remote
   <img title="Jira — задача по созданию тестов" src="images/screen/jira.png" width="850">
 
 </p>
+
+
+## 📨 Уведомление в Telegram при помощи бота
+
+После каждой сборки бот отправляет информацию с результатами выполненных тестов
+
+<p align="center">  
+  <img src="images/screen/telegram.png" width="450">
+
+</p>
+
+## 🎬 Пример видео выполнения тестов на Selenoid
+
+Видео каждой сессии пишется Selenoid и прикрепляется к тесту в отчёте. Пример:
+
+<p align="center">  
+  <img src="images/screen/test.gif" width="850">
+</p>
