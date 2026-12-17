@@ -14,7 +14,7 @@
 
 
 
-## 🛠 Технологии и инструменты
+## 🛠Технологии и инструменты
 
 | Java                                                                                                      | IntelliJ  <br>  Idea                                                                                               | GitHub                                                                                                     | JUnit 5                                                                                                           | Gradle                                                                                                     | Selenide                                                                                                         | Selenoid                                                                                                                  | Allure <br> Report                                                                                                         |  Jenkins                                                                                                        |   Jira                                                                                                              | Telegram                                                                                                                                |                                                                                            Allure <br> TestOps 
 |:----------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------:|
@@ -27,9 +27,9 @@
 - Проверка валидации поля Email
 - Проверка валидации поля Номер телефона
 
-## 🏗 Сборка в Jenkins 
+## 🏗 Сборка в Jenkins
 
-Параметризованная сборка [Jenkins] (https://jenkins.qa.guru/view/java_students/job/44_Elena_P_ui_test_demo_qa/)
+Параметризованная сборка Jenkins https://jenkins.qa.guru/view/java_students/job/44_Elena_P_ui_test_demo_qa/
 
 ![Сборка в Jenkins](images/screen/jenkins_build.png)
 
@@ -43,11 +43,11 @@
 - _remote (хост удалённого сервера Selenoid, например selenoid.qa.guru)_
 
 
-## ▶️ Команда для запуска из терминала
+## ▶️ Команды для запуска из терминала
 
 Удаленный запуск с использованием Jenkins+Selinoid(требуется логин и пароль):
 ```bash  
-gradle clean test -Denv=remote
+gradle clean test 
 ```
 
 
@@ -56,13 +56,13 @@ gradle clean test -Denv=remote
 ### *Основная страница отчёта*
 
 <p align="center">  
-<img title="Allure Overview Dashboard" src="images/screen/allure-jenkins.png" width="850">  
+<img title="Allure Dashboard" src="images/screen/allure-jenkins.png" width="800">  
 </p>  
 
 ### *Тест-кейсы*
 
 <p align="center">  
-<img title="Allure Tests" src="images/screen/allure-test.png" width="850">  
+<img title="Allure Tests" src="images/screen/allure-test.png" width="800">  
 </p>
 
 
@@ -72,20 +72,20 @@ gradle clean test -Denv=remote
 ### Allure TestOps Dashboard
 
 <p align="center">  
-<img title="Allure TestOps Dashboard" src="images/screen/TestOps Dashboard.png" width="850">  
+<img title="Allure TestOps Dashboard" src="images/screen/TestOps Dashboard.png" width="800">  
 </p>  
 
 ### Авто и Ручные тест-кейсы
 
 <p align="center">  
-<img title="Allure Tests" src="images/screen/Allure Tests.png" width="850">
+<img title="Allure Tests" src="images/screen/Allure Tests.png" width="800">
 
 </p>
 
 ## 🎫 Интеграция с Jira
 
 <p align="center">  
-  <img title="Jira — задача по созданию тестов" src="images/screen/jira.png" width="850">
+  <img title="Jira — задача по созданию тестов" src="images/screen/jira.png" width="800">
 
 </p>
 
@@ -104,5 +104,5 @@ gradle clean test -Denv=remote
 Видео каждой сессии пишется Selenoid и прикрепляется к тесту в отчёте. Пример:
 
 <p align="center">  
-  <img src="images/screen/test.gif" width="850">
+  <img src="images/screen/test.gif" width="800">
 </p>
